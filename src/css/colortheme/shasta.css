@@ -50,7 +50,7 @@
   --color-s3-lighter: #d9ebd9;
 
   /* Utility header */
-  --utility-header-background: var(--color-s1);
+  --utility-header-background: var(--color-s1-lighter);
 
   /* Main nav */
   --mobile-menu-icon-color: var(--color-p2);
