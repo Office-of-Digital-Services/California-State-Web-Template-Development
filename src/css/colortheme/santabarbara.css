@@ -49,6 +49,9 @@
   --color-s3-light: #f1d7bc;
   --color-s3-lighter: #f6e5d3;
 
+  /* Utility header */
+  --utility-header-background: var(--color-s1);
+
   /* Main nav */
   --mobile-menu-icon-color: var(--color-p2);
   --main-nav-color: var(--color-p2);
